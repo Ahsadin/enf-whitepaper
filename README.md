@@ -11,7 +11,7 @@ A sealed, offline "Neural BIOS" for batteryless devices.
 - Energy thresholds with fail-closed brown-out (`V_on` / `V_safe` / `V_cut`)
 
 ## Downloads
-- **Whitepaper PDF (repo):** [ENF-Whitepaper-v1.0-2025-10-09.pdf](ENF-Whitepaper-v1.0-2025-10-09.pdf)
+- **Whitepaper PDF (repo):** [ENF-Whitepaper-v1.0.1-2025-10-09.pdf](ENF-Whitepaper-v1.0.1-2025-10-09.pdf)
 - **Archived record (DOI):** https://doi.org/10.5281/zenodo.17298403
 
 ## What is ENF
