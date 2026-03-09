@@ -13,14 +13,14 @@ A sealed, offline "Neural BIOS" for batteryless devices.
 ## Downloads
 - **Whitepaper PDF (repo):** [ENF-Whitepaper-v1.0.1-2025-10-09.pdf](ENF-Whitepaper-v1.0.1-2025-10-09.pdf)
 - **Zenodo DOI:** [https://doi.org/10.5281/zenodo.17298403](https://doi.org/10.5281/zenodo.17298403)
-- **ResearchGate:** [https://www.researchgate.net/publication/396325650_Embedded_Neural_Firmware_ENF_A_Deterministic_Offline_Neural_BIOS_for_Batteryless_Devices](https://www.researchgate.net/publication/396325650_Embedded_Neural_Firmware_ENF_A_De)
+- **ResearchGate:** [https://www.researchgate.net/publication/396325650_Embedded_Neural_Firmware_ENF_A_Deterministic_Offline_Neural_BIOS_for_Batteryless_Devices](https://www.researchgate.net/publication/396325650_Embedded_Neural_Firmware_ENF_A_Deterministic_Offline_Neural_BIOS_for_Batteryless_Devices)
 
 
 ## What is ENF
 ENF is a strict pattern for tiny neural firmware: the model is burned into memory and never changes; there is no network stack; timing and memory are fixed and testable; each device proves identity via a silicon PUF; execution only runs when harvested voltage is safe.
 
 ## Files
-- `ENF-Whitepaper-v1.0-2025-10-09.pdf`
+- `ENF-Whitepaper-v1.0.1-2025-10-09.pdf`
 - *(optional, later)* `conformance/` — `manifest.yml`, `boot_measurement.json`, `wcet.csv`, `energy_thresholds.txt`
 
 ## How to cite
